@@ -11,10 +11,10 @@ const siteUrl = "https://www.sacoriverlodgeandsuites.com";
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "Saco River Motor Lodge & Suites | Family-Friendly Lodging in Conway NH | Mt Washington Valley",
+    default: "Saco River Motor Lodge & Suites | Pet-Friendly Motel & Hotel in Conway, NH",
     template: "%s | Saco River Motor Lodge"
   },
-  description: "Experience family-friendly lodging at Saco River Motor Lodge & Suites in Conway, NH. Located on the scenic Saco River with pool, playground, fire pits, and direct river access. Minutes from North Conway shopping, skiing at Attitash, Wildcat & Cranmore, hiking, and Mt Washington Valley attractions.",
+  description: "Family- and pet-friendly motel and suites on the Saco River in Conway, NH: outdoor pool, playground, fire pits, suites with full kitchens. About 15 minutes to North Conway and Settlers Green, 7 minutes to the Fryeburg Fair.",
   keywords: [
     "Saco River Motor Lodge",
     "Conway NH hotels",
@@ -32,7 +32,14 @@ export const metadata: Metadata = {
     "Attitash lodging",
     "Cranmore Mountain lodging",
     "New Hampshire vacation rentals",
-    "riverfront motel New Hampshire"
+    "riverfront motel New Hampshire",
+    "motel Conway NH",
+    "hotel Center Conway NH",
+    "lodging near North Conway",
+    "hotels near Settlers Green",
+    "ski lodging near Cranmore",
+    "suites with kitchen North Conway",
+    "places to stay White Mountains NH"
   ],
   authors: [{ name: "Saco River Motor Lodge" }],
   creator: "Saco River Motor Lodge",
@@ -94,9 +101,12 @@ export const metadata: Metadata = {
 // JSON-LD Structured Data for LocalBusiness/Hotel
 const jsonLd = {
   "@context": "https://schema.org",
-  "@type": ["Hotel", "LodgingBusiness"],
+  "@type": ["Motel", "Hotel", "LodgingBusiness"],
   name: "Saco River Motor Lodge & Suites",
-  description: "Family-friendly motor lodge on the scenic Saco River with pool, playground, fire pits, grills, and direct river access. Pet-friendly rooms and suites available.",
+  description: "Family-friendly motor lodge on the scenic Saco River in Center Conway, NH, with an outdoor pool, playground, fire pits, grills and direct river access. Pet-friendly king rooms, double rooms and 2–3 bedroom suites with full kitchens, about 15 minutes from North Conway in the Mount Washington Valley.",
+  hasMap: "https://www.google.com/maps/search/?api=1&query=Saco+River+Motor+Lodge+%26+Suites+2626+E+Main+St+Center+Conway+NH",
+  currenciesAccepted: "USD",
+  containedInPlace: { "@type": "Place", name: "Mount Washington Valley, White Mountains, New Hampshire" },
   url: siteUrl,
   telephone: "+1-603-447-3720",
   email: "sacorivermotorlodge@yahoo.com",
@@ -137,7 +147,8 @@ const jsonLd = {
   },
   sameAs: [
     "https://www.facebook.com/SacoRiverLodgeAndSuites",
-    "https://www.tripadvisor.co.uk/Hotel_Review-g46054-d1210880-Reviews-Saco_River_Lodge_Suites-Conway_New_Hampshire.html"
+    "https://www.tripadvisor.co.uk/Hotel_Review-g46054-d1210880-Reviews-Saco_River_Lodge_Suites-Conway_New_Hampshire.html",
+    "https://www.booking.com/hotel/us/center-conway-2626-east-main-street.html"
   ]
 };
 

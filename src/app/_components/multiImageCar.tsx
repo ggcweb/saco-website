@@ -15,6 +15,7 @@ type cardData = {
   name: string;
   picture: StaticImageData;
   desc?: string;
+  alt?: string;
   link: string;
 };
 
@@ -24,8 +25,9 @@ type cards = {
   backColor: string;
   textColor: string;
   link: boolean;
+  altFallback?: string;
 }
-export const MultiImageSlider: React.FC<cards> = ({ data, cardColor, backColor, link, textColor }) => {
+export const MultiImageSlider: React.FC<cards> = ({ data, cardColor, backColor, link, textColor, altFallback }) => {
   const plugin = React.useRef(
     Autoplay({ delay: 4000, stopOnInteraction: false, stopOnMouseEnter: false, stopOnFocusIn: true}),
   )
@@ -41,7 +43,7 @@ export const MultiImageSlider: React.FC<cards> = ({ data, cardColor, backColor, 
                   <Card className="border-none">
                     <CardContent className="flex aspect-square items-center justify-center p-4 flex-col gap-4 rounded-xl" style={{background: cardColor, color: textColor}}>
                       <span className="text-2xl font-semibold">{_.name}</span>
-                      <Image src={_.picture} alt="" className="w-80 h-80"/>
+                      <Image src={_.picture} alt={_.alt ?? (_.name ? `${_.name} near Saco River Motor Lodge in Conway, NH` : `${altFallback ?? "Mt Washington Valley"}, photo ${index + 1}`)} className="w-80 h-80"/>
                     </CardContent>
                   </Card>
                 </Link>
@@ -50,7 +52,7 @@ export const MultiImageSlider: React.FC<cards> = ({ data, cardColor, backColor, 
                   <Card className="border-none">
                     <CardContent className="flex aspect-square items-center justify-center p-4 flex-col gap-4 rounded-xl" style={{background: cardColor, color: textColor}}>
                       <span className="text-2xl font-semibold">{_.name}</span>
-                      <Image src={_.picture} alt="" className="w-80 h-80"/>
+                      <Image src={_.picture} alt={_.alt ?? (_.name ? `${_.name} near Saco River Motor Lodge in Conway, NH` : `${altFallback ?? "Mt Washington Valley"}, photo ${index + 1}`)} className="w-80 h-80"/>
                     </CardContent>
                   </Card>
               )}

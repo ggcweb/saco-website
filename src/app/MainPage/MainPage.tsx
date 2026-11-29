@@ -22,6 +22,7 @@ import foliage from "~/static/Pictures/Carousel-Pictures/foliage.png"
 import fair from "~/static/Pictures/Carousel-Pictures/fryeburgfair.png"
 import kayak from "~/static/Pictures/Carousel-Pictures/saco-river-canoe.jpg"
 import storyland from "~/static/Pictures/Carousel-Pictures/storyland.jpg"
+import cranmore from "~/static/Pictures/Carousel-Pictures/cranmore.jpg"
 // Room Types
 import suite from "~/static/Pictures/Room-Pictures/suite-living-room.jpg"
 import kingRoom from "~/static/Pictures/Room-Pictures/king-room.jpg"
@@ -42,7 +43,8 @@ export default function MainPage() {
     { name: "Foliage", picture: foliage, link: "/AreaActivities/Foliage" },
     { name: "Fryeburg Fair", picture: fair, link: "/AreaActivities/Fair" },
     { name: "Train", picture: train, link: "/AreaActivities/Train" },
-    { name: "Summer Fun", picture: kayak, link: "/AreaActivities/Kayak" },
+    { name: "Saco River Kayaking", picture: kayak, link: "/AreaActivities/Kayak" },
+    { name: "Cranmore Skiing", picture: cranmore, link: "/AreaActivities/Cranmore" },
     { name: "Storyland", picture: storyland, link: "/AreaActivities/Storyland" }
   ]
 
@@ -68,8 +70,8 @@ export default function MainPage() {
       {/* Hero Section */}
       <HeroSection
         backgroundImage={heroImage}
-        title="Welcome to Saco River Motor Lodge & Suites"
-        subtitle="Experience the beauty of the White Mountains from our peaceful retreat in Conway, NH"
+        title="Saco River Motor Lodge & Suites in Conway, NH"
+        subtitle="A family- and pet-friendly motel and suites on the Saco River, minutes from North Conway and the White Mountains"
       />
 
       {/* Welcome Section */}
@@ -78,7 +80,7 @@ export default function MainPage() {
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div className="animate-fade-in-up">
               <h2 className="heading-section text-ocean-deep mb-6">
-                Your Family Retreat in the White Mountains
+                A Family-Friendly Conway, NH Motel on the Saco River
               </h2>
               <div className="space-y-4 text-muted-foreground leading-relaxed">
                 <p>
@@ -89,6 +91,9 @@ export default function MainPage() {
                 </p>
                 <p>
                   In the winter we have ski packages with many major ski mountains; Attitash, Wildcat, Cranmore and Shawnee Peak. All kinds of activities going on in and around the valley.
+                </p>
+                <p>
+                  Choose a king room, a double room, or a 2–3 bedroom suite with a full kitchen, and bring the dog: we&apos;re a pet-friendly hotel, about 15 minutes from North Conway village and the Settlers Green outlets.
                 </p>
               </div>
               <Link
@@ -206,7 +211,7 @@ export default function MainPage() {
         <div className="container mx-auto max-w-6xl">
           <div className="text-center">
             <h2 className="heading-section text-ocean-deep mb-6">
-              The Perfect Location
+              Where to Stay Near North Conway &amp; the White Mountains
             </h2>
             <div className="max-w-3xl mx-auto text-muted-foreground space-y-4">
               <p>
@@ -216,6 +221,19 @@ export default function MainPage() {
                 You name it and you can find it here in the Mt. Washington Valley. Spend the day shopping with your friends at Settler&apos;s Green Tax-free outlets, and ask us about our shopping deals!
               </p>
             </div>
+            <ul className="max-w-3xl mx-auto mt-8 grid sm:grid-cols-2 gap-x-8 gap-y-2 text-left text-muted-foreground">
+              <li><strong className="text-ocean-deep">Fryeburg Fair:</strong> about 3 miles (7 min)</li>
+              <li><strong className="text-ocean-deep">Kancamagus Highway:</strong> about 6 miles (13 min)</li>
+              <li><strong className="text-ocean-deep">Settlers Green outlets:</strong> about 7 miles (15 min)</li>
+              <li><strong className="text-ocean-deep">North Conway village &amp; Scenic Railroad:</strong> about 8 miles (17 min)</li>
+              <li><strong className="text-ocean-deep">Cranmore Mountain:</strong> about 9 miles (20 min)</li>
+              <li><strong className="text-ocean-deep">Story Land, Glen:</strong> about 14 miles (30 min)</li>
+              <li><strong className="text-ocean-deep">Attitash, Bartlett:</strong> about 17 miles (35 min)</li>
+              <li><strong className="text-ocean-deep">Mt Washington Auto Road:</strong> about 28 miles (50 min)</li>
+            </ul>
+            <p className="max-w-3xl mx-auto mt-6 text-muted-foreground">
+              Planning a North Conway trip? Read our guide to <Link href="/north-conway-lodging" className="text-ocean-deep font-semibold underline">lodging near North Conway</Link>.
+            </p>
             <Link href="/AreaActivities" className="btn-primary mt-8 inline-block">
               Explore Area Activities
             </Link>

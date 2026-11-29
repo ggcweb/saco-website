@@ -44,7 +44,7 @@ export default function Dining() {
       <section className="relative py-24 bg-ocean-deep text-white text-center">
         <div className="container mx-auto px-4 max-w-4xl">
           <h1 className="heading-display mb-4 animate-fade-in-up">
-            Local Restaurants
+            Restaurants Near Conway &amp; North Conway, NH
           </h1>
           <p className="text-xl text-white/80 animate-fade-in-up" style={{ animationDelay: '100ms' }}>
             Experience the culinary delights of North Conway

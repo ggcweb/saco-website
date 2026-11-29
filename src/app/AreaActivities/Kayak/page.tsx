@@ -30,7 +30,7 @@ export default function Kayak() {
       <section className="relative py-24 bg-ocean-deep text-white text-center">
         <div className="container mx-auto px-4 max-w-4xl">
           <h1 className="heading-display mb-4 animate-fade-in-up">
-            Summer Fun
+            Saco River Kayaking, Canoeing &amp; Tubing
           </h1>
           <p className="text-xl text-white/80 animate-fade-in-up" style={{ animationDelay: '100ms' }}>
             Kayaking, Adventure Parks, and Outdoor Excitement

@@ -15,7 +15,7 @@ export default function MtWashington() {
       <section className="relative py-24 bg-ocean-deep text-white text-center">
         <div className="container mx-auto px-4 max-w-4xl">
           <h1 className="heading-display mb-4 animate-fade-in-up">
-            Mount Washington
+            Lodging Near Mount Washington, NH
           </h1>
           <p className="text-xl text-white/80 animate-fade-in-up" style={{ animationDelay: '100ms' }}>
             The Highest Peak in the Northeast

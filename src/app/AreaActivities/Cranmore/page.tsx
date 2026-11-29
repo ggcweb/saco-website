@@ -3,8 +3,8 @@ import Link from "next/link";
 import { ExternalLink } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Cranmore Mountain Resort - Skiing & Adventures",
-  description: "Experience Cranmore Mountain Resort in North Conway. Skiing, tubing, mountain adventures and more, just minutes from Saco River Motor Lodge.",
+  title: "Ski Lodging Near Cranmore, Attitash & Wildcat",
+  description: "Ski lodging near Cranmore Mountain in North Conway, NH: about 20 minutes from Saco River Motor Lodge, with ski packages for Cranmore, Attitash, Wildcat and Shawnee Peak.",
 };
 
 export default function Cranmore() {
@@ -14,7 +14,7 @@ export default function Cranmore() {
       <section className="relative py-24 bg-ocean-deep text-white text-center">
         <div className="container mx-auto px-4 max-w-4xl">
           <h1 className="heading-display mb-4 animate-fade-in-up">
-            Cranmore Mountain Resort
+            Ski Lodging Near Cranmore Mountain
           </h1>
           <p className="text-xl text-white/80 animate-fade-in-up" style={{ animationDelay: '100ms' }}>
             Skiing, Tubing & Mountain Adventure Park
@@ -30,6 +30,11 @@ export default function Cranmore() {
             Renowned for its family-friendly atmosphere, Cranmore offers skiing and snowboarding in the winter,
             along with a tubing park and mountain adventure park. In the summer, enjoy the mountain coaster,
             scenic chairlift rides, and the aerial adventure park.
+          </p>
+          <p className="text-lg leading-relaxed text-muted-foreground">
+            Saco River Motor Lodge is about 9 miles (20 minutes) from Cranmore, 17 miles from Attitash in Bartlett and
+            26 miles from Wildcat in Pinkham Notch. We offer ski packages with Attitash, Wildcat, Cranmore and Shawnee Peak:
+            call 603-447-3720 for details. After a day on the mountain, our 2–3 bedroom suites have full kitchens for the whole group.
           </p>
         </div>
 
