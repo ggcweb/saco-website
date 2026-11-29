@@ -15,7 +15,8 @@
     "start": "next start",
     "typecheck": "tsc --noEmit",
     "deploy": "next build && bash scripts/deploy.sh",
-    "deploy:only": "bash scripts/deploy.sh"
+    "deploy:only": "bash scripts/deploy.sh",
+    "indexnow": "node scripts/indexnow.mjs"
   },
   "dependencies": {
     "@radix-ui/react-accordion": "^1.2.2",

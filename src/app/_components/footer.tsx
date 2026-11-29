@@ -104,11 +104,34 @@ export function Footer() {
                 </Link>
               </li>
               <li>
+                <Link href="/north-conway-lodging" className="hover:text-red-400 transition-colors">
+                  Lodging Near North Conway
+                </Link>
+              </li>
+              <li>
+                <Link href="/AreaActivities/Cranmore" className="hover:text-red-400 transition-colors">
+                  Ski Lodging Near Cranmore
+                </Link>
+              </li>
+              <li>
                 <a
                   href="https://reservation.asiwebres.com/v4/RoomAvailability.aspx?id=00e22842fd1a4b53bf3d6654ca2f1b9f&lang=en&Curr=1"
                   className="hover:text-red-400 transition-colors"
                 >
                   Make a Reservation
+                </a>
+              </li>
+            </ul>
+            <h4 className="text-lg font-display font-semibold mt-8 mb-4">Sister Properties</h4>
+            <ul className="space-y-3">
+              <li>
+                <a href="https://merrillfarminn.com/" className="hover:text-red-400 transition-colors">
+                  Merrill Farm Inn, North Conway
+                </a>
+              </li>
+              <li>
+                <a href="https://newenglandhotelgroup.com/" className="hover:text-red-400 transition-colors">
+                  New England Hotel Group
                 </a>
               </li>
             </ul>

@@ -80,6 +80,10 @@ export const breadcrumbs: Record<string, BreadcrumbItem[]> = {
         { name: "Area Activities", url: "https://www.sacoriverlodgeandsuites.com/AreaActivities/" },
         { name: "Cranmore Mountain", url: "https://www.sacoriverlodgeandsuites.com/AreaActivities/Cranmore/" }
     ],
+    "/north-conway-lodging/": [
+        { name: "Home", url: "https://www.sacoriverlodgeandsuites.com/" },
+        { name: "Lodging Near North Conway", url: "https://www.sacoriverlodgeandsuites.com/north-conway-lodging/" }
+    ],
 };
 
 // FAQ data for schema markup
@@ -131,7 +135,7 @@ export const faqs: Record<string, FAQItem[]> = {
         },
         {
             question: "How far is the lodge from North Conway?",
-            answer: "We are located just minutes from North Conway, making it easy to access shopping, dining, and attractions."
+            answer: "We are about 8 miles (15 to 20 minutes) from North Conway village and about 7 miles from Settlers Green, in Center Conway on Route 302."
         },
         {
             question: "What ski resorts are nearby?",

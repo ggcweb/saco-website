@@ -17,8 +17,8 @@ type cardData = {
 };
 
 export const metadata: Metadata = {
-  title: "Story Land - Family Theme Park in NH",
-  description: "Visit Story Land, the premier children's theme park in New Hampshire. Enjoy rides, shows, and attractions just a short drive from Saco River Motor Lodge.",
+  title: "Hotel Near Story Land NH - Family Lodging",
+  description: "Family lodging near Story Land in Glen, NH: Saco River Motor Lodge has a pool, playground and kitchen suites about 30 minutes from the park. Rides, shows and park seasons.",
 };
 
 export default function Storyland() {
@@ -39,7 +39,7 @@ export default function Storyland() {
       <section className="relative py-24 bg-ocean-deep text-white text-center">
         <div className="container mx-auto px-4 max-w-4xl">
           <h1 className="heading-display mb-4 animate-fade-in-up">
-            Story Land
+            Story Land: Family Lodging Near Glen, NH
           </h1>
           <p className="text-xl text-white/80 animate-fade-in-up" style={{ animationDelay: '100ms' }}>
             Where Fantasy Lives!
@@ -59,6 +59,7 @@ export default function Storyland() {
                 cardColor={"white"}
                 link={false}
                 textColor={"black"}
+                altFallback="Story Land theme park in Glen, NH"
               />
             </div>
 
@@ -73,7 +74,10 @@ export default function Storyland() {
                 every day from mid June to Labor Day; and then Saturdays & Sundays from Labor Day through Columbus Day.
                 With 21 wonderfully themed rides, three lively shows, countless unique play areas, and acres of
                 beautifully landscaped gardens and immaculate grounds, Story Land is the perfect place to create
-                family memories to last a lifetime. A New England favorite for generations of families for more than 55 years.
+                family memories to last a lifetime. A New England favorite for generations of families since 1954.
+              </p>
+              <p className="text-muted-foreground leading-relaxed">
+                Story Land is about 14 miles (30 minutes) from Saco River Motor Lodge. Families like staying with us for Story Land weekends: a pool and playground to come back to, suites with full kitchens, and lower rates than the hotels in the village.
               </p>
             </div>
 

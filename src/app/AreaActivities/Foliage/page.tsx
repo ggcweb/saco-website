@@ -34,7 +34,7 @@ export default function Foliage() {
       <section className="relative py-24 bg-ocean-deep text-white text-center">
         <div className="container mx-auto px-4 max-w-4xl">
           <h1 className="heading-display mb-4 animate-fade-in-up">
-            New England Foliage
+            Fall Foliage Lodging in the White Mountains
           </h1>
           <p className="text-xl text-white/80 animate-fade-in-up" style={{ animationDelay: '100ms' }}>
             Witness the brilliant crimsons and golds of fall
@@ -64,6 +64,7 @@ export default function Foliage() {
                 cardColor={"white"}
                 textColor={"black"}
                 link={false}
+                altFallback="Fall foliage in the White Mountains near Conway, NH"
               />
             </div>
           </div>

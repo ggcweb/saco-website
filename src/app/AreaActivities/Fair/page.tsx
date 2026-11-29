@@ -16,7 +16,7 @@ export default function Fair() {
       <section className="relative py-24 bg-ocean-deep text-white text-center">
         <div className="container mx-auto px-4 max-w-4xl">
           <h1 className="heading-display mb-4 animate-fade-in-up">
-            Fryeburg Fair
+            Fryeburg Fair Lodging: 3 Miles from the Fairgrounds
           </h1>
           <p className="text-xl text-white/80 animate-fade-in-up" style={{ animationDelay: '100ms' }}>
             September 27 - October 25, 2025
