@@ -3,4 +3,4 @@ User-agent: *
 Allow: /
 
 # Sitemap location
-Sitemap: https://sacorivermotorlodge.com/sitemap.xml
+Sitemap: https://www.sacoriverlodgeandsuites.com/sitemap.xml
