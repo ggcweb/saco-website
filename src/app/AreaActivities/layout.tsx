@@ -2,7 +2,7 @@ import { type Metadata } from "next";
 import { generateBreadcrumbSchema, generateFAQSchema } from "~/lib/seo-config";
 
 export const metadata: Metadata = {
-    title: "Area Activities - Skiing, Hiking, Shopping & Attractions",
+    title: { default: "Area Activities - Skiing, Hiking, Shopping & Attractions", template: "%s | Saco River Motor Lodge" },
     description: "Mt Washington Valley activities: skiing at Attitash, Wildcat & Cranmore, hiking, Settler's Green outlets, Storyland, Fryeburg Fair & Saco River kayaking.",
     keywords: ["Mt Washington Valley activities", "North Conway attractions", "Conway NH things to do", "Fryeburg Fair lodging", "Attitash ski lodge", "Storyland hotel", "White Mountains hiking", "Settler's Green shopping", "Saco River kayaking"],
     openGraph: {

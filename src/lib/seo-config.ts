@@ -16,69 +16,69 @@ export interface FAQItem {
 // Breadcrumb definitions for all pages
 export const breadcrumbs: Record<string, BreadcrumbItem[]> = {
     "/": [
-        { name: "Home", url: "https://sacorivermotorlodge.com/" }
+        { name: "Home", url: "https://www.sacoriverlodgeandsuites.com/" }
     ],
     "/Amenities/": [
-        { name: "Home", url: "https://sacorivermotorlodge.com/" },
-        { name: "Amenities", url: "https://sacorivermotorlodge.com/Amenities/" }
+        { name: "Home", url: "https://www.sacoriverlodgeandsuites.com/" },
+        { name: "Amenities", url: "https://www.sacoriverlodgeandsuites.com/Amenities/" }
     ],
     "/RoomsandSuites/": [
-        { name: "Home", url: "https://sacorivermotorlodge.com/" },
-        { name: "Rooms & Suites", url: "https://sacorivermotorlodge.com/RoomsandSuites/" }
+        { name: "Home", url: "https://www.sacoriverlodgeandsuites.com/" },
+        { name: "Rooms & Suites", url: "https://www.sacoriverlodgeandsuites.com/RoomsandSuites/" }
     ],
     "/AreaActivities/": [
-        { name: "Home", url: "https://sacorivermotorlodge.com/" },
-        { name: "Area Activities", url: "https://sacorivermotorlodge.com/AreaActivities/" }
+        { name: "Home", url: "https://www.sacoriverlodgeandsuites.com/" },
+        { name: "Area Activities", url: "https://www.sacoriverlodgeandsuites.com/AreaActivities/" }
     ],
     "/AreaActivities/MtWashington/": [
-        { name: "Home", url: "https://sacorivermotorlodge.com/" },
-        { name: "Area Activities", url: "https://sacorivermotorlodge.com/AreaActivities/" },
-        { name: "Mt Washington", url: "https://sacorivermotorlodge.com/AreaActivities/MtWashington/" }
+        { name: "Home", url: "https://www.sacoriverlodgeandsuites.com/" },
+        { name: "Area Activities", url: "https://www.sacoriverlodgeandsuites.com/AreaActivities/" },
+        { name: "Mt Washington", url: "https://www.sacoriverlodgeandsuites.com/AreaActivities/MtWashington/" }
     ],
     "/AreaActivities/Hiking/": [
-        { name: "Home", url: "https://sacorivermotorlodge.com/" },
-        { name: "Area Activities", url: "https://sacorivermotorlodge.com/AreaActivities/" },
-        { name: "Hiking", url: "https://sacorivermotorlodge.com/AreaActivities/Hiking/" }
+        { name: "Home", url: "https://www.sacoriverlodgeandsuites.com/" },
+        { name: "Area Activities", url: "https://www.sacoriverlodgeandsuites.com/AreaActivities/" },
+        { name: "Hiking", url: "https://www.sacoriverlodgeandsuites.com/AreaActivities/Hiking/" }
     ],
     "/AreaActivities/SettlersGreen/": [
-        { name: "Home", url: "https://sacorivermotorlodge.com/" },
-        { name: "Area Activities", url: "https://sacorivermotorlodge.com/AreaActivities/" },
-        { name: "Settlers Green", url: "https://sacorivermotorlodge.com/AreaActivities/SettlersGreen/" }
+        { name: "Home", url: "https://www.sacoriverlodgeandsuites.com/" },
+        { name: "Area Activities", url: "https://www.sacoriverlodgeandsuites.com/AreaActivities/" },
+        { name: "Settlers Green", url: "https://www.sacoriverlodgeandsuites.com/AreaActivities/SettlersGreen/" }
     ],
     "/AreaActivities/Dining/": [
-        { name: "Home", url: "https://sacorivermotorlodge.com/" },
-        { name: "Area Activities", url: "https://sacorivermotorlodge.com/AreaActivities/" },
-        { name: "Dining", url: "https://sacorivermotorlodge.com/AreaActivities/Dining/" }
+        { name: "Home", url: "https://www.sacoriverlodgeandsuites.com/" },
+        { name: "Area Activities", url: "https://www.sacoriverlodgeandsuites.com/AreaActivities/" },
+        { name: "Dining", url: "https://www.sacoriverlodgeandsuites.com/AreaActivities/Dining/" }
     ],
     "/AreaActivities/Foliage/": [
-        { name: "Home", url: "https://sacorivermotorlodge.com/" },
-        { name: "Area Activities", url: "https://sacorivermotorlodge.com/AreaActivities/" },
-        { name: "Fall Foliage", url: "https://sacorivermotorlodge.com/AreaActivities/Foliage/" }
+        { name: "Home", url: "https://www.sacoriverlodgeandsuites.com/" },
+        { name: "Area Activities", url: "https://www.sacoriverlodgeandsuites.com/AreaActivities/" },
+        { name: "Fall Foliage", url: "https://www.sacoriverlodgeandsuites.com/AreaActivities/Foliage/" }
     ],
     "/AreaActivities/Fair/": [
-        { name: "Home", url: "https://sacorivermotorlodge.com/" },
-        { name: "Area Activities", url: "https://sacorivermotorlodge.com/AreaActivities/" },
-        { name: "Fryeburg Fair", url: "https://sacorivermotorlodge.com/AreaActivities/Fair/" }
+        { name: "Home", url: "https://www.sacoriverlodgeandsuites.com/" },
+        { name: "Area Activities", url: "https://www.sacoriverlodgeandsuites.com/AreaActivities/" },
+        { name: "Fryeburg Fair", url: "https://www.sacoriverlodgeandsuites.com/AreaActivities/Fair/" }
     ],
     "/AreaActivities/Train/": [
-        { name: "Home", url: "https://sacorivermotorlodge.com/" },
-        { name: "Area Activities", url: "https://sacorivermotorlodge.com/AreaActivities/" },
-        { name: "Conway Scenic Railroad", url: "https://sacorivermotorlodge.com/AreaActivities/Train/" }
+        { name: "Home", url: "https://www.sacoriverlodgeandsuites.com/" },
+        { name: "Area Activities", url: "https://www.sacoriverlodgeandsuites.com/AreaActivities/" },
+        { name: "Conway Scenic Railroad", url: "https://www.sacoriverlodgeandsuites.com/AreaActivities/Train/" }
     ],
     "/AreaActivities/Kayak/": [
-        { name: "Home", url: "https://sacorivermotorlodge.com/" },
-        { name: "Area Activities", url: "https://sacorivermotorlodge.com/AreaActivities/" },
-        { name: "Kayaking & River Fun", url: "https://sacorivermotorlodge.com/AreaActivities/Kayak/" }
+        { name: "Home", url: "https://www.sacoriverlodgeandsuites.com/" },
+        { name: "Area Activities", url: "https://www.sacoriverlodgeandsuites.com/AreaActivities/" },
+        { name: "Kayaking & River Fun", url: "https://www.sacoriverlodgeandsuites.com/AreaActivities/Kayak/" }
     ],
     "/AreaActivities/Storyland/": [
-        { name: "Home", url: "https://sacorivermotorlodge.com/" },
-        { name: "Area Activities", url: "https://sacorivermotorlodge.com/AreaActivities/" },
-        { name: "Storyland", url: "https://sacorivermotorlodge.com/AreaActivities/Storyland/" }
+        { name: "Home", url: "https://www.sacoriverlodgeandsuites.com/" },
+        { name: "Area Activities", url: "https://www.sacoriverlodgeandsuites.com/AreaActivities/" },
+        { name: "Storyland", url: "https://www.sacoriverlodgeandsuites.com/AreaActivities/Storyland/" }
     ],
     "/AreaActivities/Cranmore/": [
-        { name: "Home", url: "https://sacorivermotorlodge.com/" },
-        { name: "Area Activities", url: "https://sacorivermotorlodge.com/AreaActivities/" },
-        { name: "Cranmore Mountain", url: "https://sacorivermotorlodge.com/AreaActivities/Cranmore/" }
+        { name: "Home", url: "https://www.sacoriverlodgeandsuites.com/" },
+        { name: "Area Activities", url: "https://www.sacoriverlodgeandsuites.com/AreaActivities/" },
+        { name: "Cranmore Mountain", url: "https://www.sacoriverlodgeandsuites.com/AreaActivities/Cranmore/" }
     ],
 };
 
