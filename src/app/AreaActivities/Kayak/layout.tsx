@@ -1,8 +1,22 @@
 import { type Metadata } from "next";
 
+const title = "Saco River Kayaking & Tubing, Conway NH | Saco River Motor Lodge";
+const description =
+  "Kayak, canoe and tube the Saco River in Center Conway, NH. Saco Bound rentals are just down Route 302 from Saco River Motor Lodge: calm water and sandy beaches.";
+
 export const metadata: Metadata = {
-  title: "Saco River Kayaking, Canoeing & Tubing",
-  description: "Kayak, canoe and tube the Saco River right from Saco River Motor Lodge in Center Conway, NH, with local rentals from Saco Bound and Saco River Canoe.",
+  title: { absolute: title },
+  description,
+  openGraph: {
+    type: "website",
+    locale: "en_US",
+    url: "/AreaActivities/Kayak/",
+    siteName: "Saco River Motor Lodge & Suites",
+    title,
+    description,
+    images: [{ url: "/logo.png", width: 800, height: 600, alt: "Saco River Motor Lodge & Suites" }],
+  },
+  twitter: { card: "summary_large_image", title, description, images: ["/logo.png"] },
 };
 
 export default function Layout({ children }: { children: React.ReactNode }) {

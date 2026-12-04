@@ -30,7 +30,7 @@ export default function Kayak() {
       <section className="relative py-24 bg-ocean-deep text-white text-center">
         <div className="container mx-auto px-4 max-w-4xl">
           <h1 className="heading-display mb-4 animate-fade-in-up">
-            Saco River Kayaking, Canoeing &amp; Tubing
+            Saco River Kayaking, Canoeing &amp; Tubing in Conway, NH
           </h1>
           <p className="text-xl text-white/80 animate-fade-in-up" style={{ animationDelay: '100ms' }}>
             Kayaking, Adventure Parks, and Outdoor Excitement
@@ -41,6 +41,14 @@ export default function Kayak() {
       {/* Content Section */}
       <section className="py-16 bg-white">
         <div className="container mx-auto max-w-7xl px-4">
+          <div className="prose prose-lg max-w-3xl mx-auto text-center mb-12">
+            <p className="text-muted-foreground leading-relaxed">
+              The Saco River runs right past Saco River Motor Lodge on its way from Crawford Notch down through the Mount Washington Valley and into Maine. The stretch through Center Conway and Fryeburg is calm, clear water with sandy beaches along the banks, which makes it one of New England&apos;s favorite rivers for a family paddle or a lazy afternoon tube.
+            </p>
+            <p className="text-muted-foreground leading-relaxed">
+              Saco Bound, just down Route 302 from the lodge, rents canoes, kayaks, paddleboards and tubes and runs shuttles to the put-ins, and Saco River Canoe &amp; Kayak is a few minutes away in Fryeburg, Maine. Paddling season runs from late spring into early fall, and water levels change with the weather, so check with the outfitter before you go. Call us for Saco River rental deals for our guests.
+            </p>
+          </div>
           <div className="grid grid-cols-1 gap-8">
             {funArr.map((item, index) => (
               <Card key={index} className="flex flex-col md:flex-row overflow-hidden hover:shadow-lg transition-shadow duration-300">
