@@ -1,4 +1,5 @@
 import { type Metadata } from "next";
+import { PageSchema } from "~/app/_components/PageSchema";
 
 export const metadata: Metadata = {
   title: "Fall Foliage in the White Mountains NH",
@@ -6,5 +7,10 @@ export const metadata: Metadata = {
 };
 
 export default function Layout({ children }: { children: React.ReactNode }) {
-  return <>{children}</>;
+  return (
+    <>
+      <PageSchema path="/AreaActivities/Foliage/" />
+      {children}
+    </>
+  );
 }

@@ -27,6 +27,7 @@ import foliage from "~/static/Pictures/Carousel-Pictures/foliage.png"
 import train from "~/static/Pictures/north-conway-Train-station.jpg"
 import kayak from "~/static/Pictures/Carousel-Pictures/saco-river-canoe.jpg"
 import storyland from "~/static/Pictures/Carousel-Pictures/storyland.jpg"
+import { PageSchema } from "~/app/_components/PageSchema";
 
 type cardDataTwo = {
   name: string
@@ -121,6 +122,7 @@ export default function Activities() {
 
   return (
     <>
+      <PageSchema path="/AreaActivities/" />
       {/* Hero Section */}
       <section className="relative py-24 bg-ocean-deep">
         <div className="container mx-auto max-w-6xl px-4 text-center text-white">

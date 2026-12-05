@@ -1,16 +1,20 @@
 import { type Metadata } from "next";
 import mtWash from "~/static/Pictures/Carousel-Pictures/mtwashington_001.png"
 import Image from "next/image";
+import Link from "next/link";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "~/components/ui/accordion";
+import { PageSchema } from "~/app/_components/PageSchema";
+import { GuideSection, GuideFaqs, GuideBooking, linkClass } from "~/app/_components/GuideSection";
 
 export const metadata: Metadata = {
-  title: "Mount Washington - Auto Road, Hiking & Tours",
-  description: "Experience Mount Washington, the highest peak in the Northeast. Hike, drive the Auto Road, or take a guided tour. Just minutes from Saco River Motor Lodge.",
+  title: "Lodging Near Mount Washington, NH",
+  description: "Lodging near Mount Washington: a riverfront motel and kitchen suites in Center Conway, NH, about 50 minutes from the Auto Road. Driving, tours and hiking tips.",
 };
 
 export default function MtWashington() {
   return (
     <div className="min-h-screen bg-white">
+      <PageSchema path="/AreaActivities/MtWashington/" />
       {/* Hero Section */}
       <section className="relative py-24 bg-ocean-deep text-white text-center">
         <div className="container mx-auto px-4 max-w-4xl">
@@ -43,7 +47,7 @@ export default function MtWashington() {
             </p>
             <p className="mb-4">
               Take a guided tour in an Auto Road van with an experienced and knowledgeable driver and learn about the mountain’s
-              ecology, history, legends, and lore. Or you can drive your own vehicle and receive an audio tour on cassette or CD -
+              ecology, history, legends, and lore. Or you can drive your own vehicle and get an audio tour -
               AND the world famous &quot;THIS CAR CLIMBED MT. WASHINGTON&quot; bumper sticker!
             </p>
             <p>
@@ -81,6 +85,59 @@ export default function MtWashington() {
               </AccordionItem>
             </Accordion>
           </div>
+
+          <GuideSection title="Getting there from the lodge">
+            <p>
+              The Mt Washington Auto Road is about 28 miles, or 50 minutes, from Saco River Motor Lodge &amp; Suites. Take Route 302
+              west to North Conway, then follow Route 16 north through Glen and Jackson into Pinkham Notch; the Auto Road base is on
+              Route 16. On the way you pass{" "}
+              <Link href="/AreaActivities/Storyland" className={linkClass}>Story Land</Link> in Glen and Wildcat Mountain in Pinkham
+              Notch. The AMC Pinkham Notch Visitor Center, where the Tuckerman Ravine Trail starts, is
+              a few miles south of the Auto Road on the same highway.
+            </p>
+          </GuideSection>
+
+          <GuideSection title="What to know before you go">
+            <ul className="list-disc pl-6 space-y-2">
+              <li>
+                <strong className="text-ocean-deep">The weather is serious.</strong> At 6,288 feet, Mount Washington is the
+                highest peak in the Northeast and is famous for fast-changing, severe weather. The summit is usually much colder
+                and windier than the valley, even in summer, so bring a warm jacket.
+              </li>
+              <li>
+                <strong className="text-ocean-deep">The Auto Road is seasonal.</strong> It opens to the public from late spring
+                into the fall and closes on days when summit conditions are too rough. Check the Auto Road&apos;s website the
+                morning you plan to go.
+              </li>
+              <li>
+                <strong className="text-ocean-deep">Drive or ride.</strong> The road is steep and narrow with no guardrails in
+                places. If you&apos;d rather not drive it yourself, the guided van tours take the wheel for you.
+              </li>
+              <li>
+                <strong className="text-ocean-deep">Pick a clear day.</strong> On a clear day the summit views stretch across
+                several states; in cloud you may see very little. Mornings are often clearer.
+              </li>
+              <li>
+                <strong className="text-ocean-deep">Hike only if prepared.</strong> Summit hikes are long, strenuous full days.
+                Start early, carry layers, food and water, and turn back if the weather turns. Our{" "}
+                <Link href="/AreaActivities/Hiking" className={linkClass}>hiking guide</Link> has easier trails close to the lodge.
+              </li>
+            </ul>
+          </GuideSection>
+
+          <GuideSection title="Make a day of it">
+            <p>
+              Pair the mountain with lunch in Jackson or North Conway, a stop at the waterfalls in Pinkham Notch, or, in the fall,
+              a loop through the <Link href="/AreaActivities/Foliage" className={linkClass}>foliage</Link>. Then come back to the
+              quiet of the Saco River for an evening at the fire pits, or a cookout in your suite&apos;s full kitchen.
+            </p>
+          </GuideSection>
+
+          <div className="w-full max-w-3xl">
+            <GuideFaqs path="/AreaActivities/MtWashington/" />
+          </div>
+
+          <GuideBooking />
 
         </div>
       </section>

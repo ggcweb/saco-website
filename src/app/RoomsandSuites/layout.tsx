@@ -2,7 +2,7 @@ import { type Metadata } from "next";
 import { generateBreadcrumbSchema, generateFAQSchema } from "~/lib/seo-config";
 
 export const metadata: Metadata = {
-    title: "Rooms & Suites - King Rooms, Double Rooms & Family Suites",
+    title: "Rooms & Kitchen Suites in Conway, NH",
     description: "Comfortable rooms at Saco River Motor Lodge: King rooms, double rooms & 2-3 bedroom suites with full kitchens. Cable TV, A/C, WiFi. Pet-friendly in Conway NH.",
     keywords: ["Saco River Motor Lodge rooms", "Conway NH hotel rooms", "North Conway suites", "Mt Washington Valley accommodations", "pet friendly hotel rooms NH", "family suites Conway", "motel rooms White Mountains"],
     openGraph: {

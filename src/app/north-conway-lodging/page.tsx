@@ -5,9 +5,9 @@ const siteUrl = "https://www.sacoriverlodgeandsuites.com";
 const bookUrl = "https://reservation.asiwebres.com/v4/RoomAvailability.aspx?id=00e22842fd1a4b53bf3d6654ca2f1b9f&lang=en&Curr=1";
 
 export const metadata: Metadata = {
-  title: "Hotels Near North Conway, NH: Motel & Suites in Conway",
+  title: { absolute: "Hotels Near North Conway, NH | Saco River Motor Lodge & Suites" },
   description:
-    "Where to stay near North Conway, NH: Saco River Motor Lodge & Suites is a pet-friendly motel with an outdoor pool and kitchen suites, about 15 minutes from the village, Settlers Green and Cranmore.",
+    "Hotels near North Conway, NH: a pet-friendly riverfront motel on the Saco River in Center Conway with a pool and kitchen suites, 3 miles from the Fryeburg Fair.",
   alternates: { canonical: "/north-conway-lodging/" },
 };
 
@@ -36,6 +36,10 @@ const faqs = [
   {
     q: "Do you have rooms with kitchens near North Conway?",
     a: "Yes. Our 2 and 3 bedroom suites have full kitchens, which makes them a good fit for families, ski groups and longer stays.",
+  },
+  {
+    q: "Is this a good place to stay for the Fryeburg Fair?",
+    a: "Yes. We're about 3 miles, or 7 minutes, from the Fryeburg Fairgrounds, which makes us one of the closest places to stay for the fair in early October. Fair week books up early, and no cancellations are allowed during Fair week.",
   },
   {
     q: "Does the motel have a pool?",
@@ -92,6 +96,22 @@ export default function NorthConwayLodging() {
           <p>
             Rooms range from king rooms and double rooms to 2 and 3 bedroom suites with full kitchens. Every room has air
             conditioning, cable TV and free WiFi, and we&apos;re a pet-friendly motel, so the dog can come too.
+          </p>
+        </div>
+
+        <h2 className="heading-section text-ocean-deep mt-14 mb-6">A Center Conway motel on the Saco River</h2>
+        <div className="space-y-5 text-lg leading-relaxed text-muted-foreground">
+          <p>
+            If you&apos;re looking for a Conway motel with more room to breathe, this is it: a riverfront motel in New Hampshire&apos;s
+            Mount Washington Valley, set in the woods with the Saco River right next door for swimming, canoeing, kayaking and
+            tubing. Our <Link href="/Amenities" className="text-ocean-deep underline">amenities</Link> include one of the largest
+            pools in the valley, a playground and soccer field, fire pits, grills and picnic tables.
+          </p>
+          <p>
+            As a pet-friendly motel in Conway, NH, we welcome up to 2 dogs per room or suite. And for{" "}
+            <Link href="/AreaActivities/Fair" className="text-ocean-deep underline">Fryeburg Fair lodging</Link>, it&apos;s hard to
+            get closer: the fairgrounds are about 3 miles east on Route 302, roughly 7 minutes away. Fair week is the busiest week
+            of our year, so book early.
           </p>
         </div>
 

@@ -3,16 +3,19 @@ import settlers from "~/static/Pictures/outlet.png"
 import Image from "next/image";
 import Link from "next/link";
 import { ExternalLink } from "lucide-react";
+import { PageSchema } from "~/app/_components/PageSchema";
+import { GuideSection, GuideFaqs, GuideBooking, linkClass } from "~/app/_components/GuideSection";
 
 export const metadata: Metadata = {
-  title: "Settlers Green Outlet Village - Tax-Free Shopping",
-  description: "Shop at Settlers Green Outlet Village in North Conway, NH. Over 60 brands, tax-free shopping, and dining just minutes from Saco River Motor Lodge.",
+  title: "Lodging Near Settlers Green Outlets, NH",
+  description: "Lodging near Settlers Green Outlet Village: a riverfront motel and kitchen suites in Center Conway, 15 minutes from tax-free shopping in North Conway, NH.",
 };
 
 export default function SettlersGreen() {
   return (
     <>
       <div className="min-h-screen bg-white">
+        <PageSchema path="/AreaActivities/SettlersGreen/" />
         {/* Hero Section */}
         <section className="relative py-24 bg-ocean-deep text-white text-center">
           <div className="container mx-auto px-4 max-w-4xl">
@@ -83,6 +86,62 @@ export default function SettlersGreen() {
             <p className="mt-8 text-muted-foreground">
               Plus over 50 more stores, restaurants and services!
             </p>
+          </div>
+        </section>
+
+        {/* Guide */}
+        <section className="py-16 px-4 container mx-auto max-w-4xl">
+          <div className="flex flex-col items-center gap-12">
+            <GuideSection title="Getting there from the lodge">
+              <p>
+                Settlers Green is about 7 miles, or 15 minutes, from Saco River Motor Lodge &amp; Suites. It&apos;s a straight
+                drive west on Route 302 from Center Conway to where Route 302 meets Route 16 in North Conway, and the outlet
+                village sits right at that junction. Parking at the outlets is free. North Conway village and the Conway Scenic
+                Railroad are a couple of minutes farther up Route 16.
+              </p>
+              <p>
+                Staying out here on the Saco River means you can shop all day and come back to a quiet riverfront motel at night,
+                with free parking at your door, fire pits and grills, and a 2 or 3 bedroom suite with a full kitchen if you&apos;re
+                travelling as a group. Prefer to stay within walking distance of the stores? Our sister property,{" "}
+                <a href="https://merrillfarminn.com/" className={linkClass}>Merrill Farm Inn</a>, is right next to Settlers Green.
+              </p>
+            </GuideSection>
+
+            <GuideSection title="Why shop here">
+              <p>
+                New Hampshire has no general sales tax, so the price on the tag is what you pay. Combined with outlet pricing,
+                that makes Settlers Green a favorite stop for back-to-school, holiday and gear shopping, and it draws shoppers
+                from all over New England. Outdoor brands are well represented, which is handy if you need a warmer layer for a
+                hike or a day on the slopes. Ask us about our shopping deals when you book.
+              </p>
+            </GuideSection>
+
+            <GuideSection title="Tips for a shopping day">
+              <ul className="list-disc pl-6 space-y-2">
+                <li>
+                  <strong className="text-ocean-deep">Go early or on a weekday.</strong> Weekends, holiday weekends and rainy summer
+                  days are the busiest, and traffic on Route 16 through North Conway builds by late morning.
+                </li>
+                <li>
+                  <strong className="text-ocean-deep">Make it a rainy-day plan.</strong> When the weather turns on a hiking or
+                  river day, the outlets are only 15 minutes away.
+                </li>
+                <li>
+                  <strong className="text-ocean-deep">Eat nearby.</strong> North Conway has dozens of places to eat; see our{" "}
+                  <Link href="/AreaActivities/Dining" className={linkClass}>restaurant guide</Link>.
+                </li>
+                <li>
+                  <strong className="text-ocean-deep">Pair it with the season.</strong> Combine a morning of shopping with{" "}
+                  <Link href="/AreaActivities/Cranmore" className={linkClass}>skiing at Cranmore</Link> in winter,{" "}
+                  <Link href="/AreaActivities/Foliage" className={linkClass}>a foliage drive</Link> in the fall, or the{" "}
+                  <Link href="/AreaActivities/Fair" className={linkClass}>Fryeburg Fair</Link> in early October.
+                </li>
+              </ul>
+            </GuideSection>
+
+            <GuideFaqs path="/AreaActivities/SettlersGreen/" />
+
+            <GuideBooking />
           </div>
         </section>
       </div>

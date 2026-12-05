@@ -93,7 +93,12 @@ export default function MainPage() {
                   In the winter we have ski packages with many major ski mountains; Attitash, Wildcat, Cranmore and Shawnee Peak. All kinds of activities going on in and around the valley.
                 </p>
                 <p>
-                  Choose a king room, a double room, or a 2–3 bedroom suite with a full kitchen, and bring the dog: we&apos;re a pet-friendly hotel, about 15 minutes from North Conway village and the Settlers Green outlets.
+                  Choose a king room, a double room, or a 2–3 bedroom suite with a full kitchen, and bring the dog: we&apos;re a pet-friendly motel in Conway, NH, welcoming up to 2 dogs per room or suite, about 15 minutes from North Conway village and the Settlers Green outlets.
+                </p>
+                <p>
+                  As a riverfront motel in NH&apos;s Mount Washington Valley, our Center Conway motel on the Saco River gives you the pool, the playground, free Wi-Fi and free parking without the North Conway traffic: see all of our{" "}
+                  <Link href="/Amenities" className="text-ocean-deep font-semibold underline">amenities, from the pool to the fire pits</Link>. Coming for the fair? For{" "}
+                  <Link href="/AreaActivities/Fair" className="text-ocean-deep font-semibold underline">Fryeburg Fair lodging</Link>, we&apos;re about 3 miles from the fairgrounds, and Fair week books up early.
                 </p>
               </div>
               <Link

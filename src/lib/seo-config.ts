@@ -145,6 +145,80 @@ export const faqs: Record<string, FAQItem[]> = {
             question: "Can I go kayaking or tubing on the Saco River?",
             answer: "Yes! The Saco River is right next to our property. We have canoe and kayak rentals available for guests, and there are also rental companies nearby like Saco Bound."
         }
+    ],
+    "/AreaActivities/Fair/": [
+        {
+            question: "How far is Saco River Motor Lodge from the Fryeburg Fair?",
+            answer: "About 3 miles, or roughly 7 minutes by car. Head east on Route 302 from the lodge, across the Maine state line, to the fairgrounds at 1154 Main Street in Fryeburg."
+        },
+        {
+            question: "When is the Fryeburg Fair?",
+            answer: "Every year in early October. The fair traditionally runs for eight days, Sunday to Sunday. Check fryeburgfair.org for this year's schedule before you book."
+        },
+        {
+            question: "When should I book a room for Fair week?",
+            answer: "As early as you can. Fair week is the busiest week of the year here and rooms fill up well ahead. All reservations require a credit card, and no cancellations are allowed during Fryeburg Fair week."
+        },
+        {
+            question: "Can I bring my dog during Fair week?",
+            answer: "Yes. Up to 2 dogs are welcome per room or suite, with a nightly cleaning fee. Dogs can't be left unattended in rooms, so check the fair's own rules on animals before you plan your day."
+        }
+    ],
+    "/AreaActivities/Foliage/": [
+        {
+            question: "When is peak fall foliage near Conway, NH?",
+            answer: "Usually from late September through mid-October. Color comes first to the higher elevations and notches, then works down into the Mount Washington Valley, so there is often good color somewhere nearby for several weeks."
+        },
+        {
+            question: "How far is the Kancamagus Highway from Saco River Motor Lodge?",
+            answer: "The Conway end of the Kancamagus Highway is about 6 miles, or 13 minutes, from the lodge."
+        },
+        {
+            question: "Do I need to book early for foliage season?",
+            answer: "Yes. Late September and early October are among the busiest weeks of the year, and the Fryeburg Fair, about 3 miles from us, falls in early October too. Book as early as you can."
+        }
+    ],
+    "/AreaActivities/SettlersGreen/": [
+        {
+            question: "How far is Settlers Green from Saco River Motor Lodge?",
+            answer: "About 7 miles, or 15 minutes, west on Route 302 to North Conway."
+        },
+        {
+            question: "Is shopping at Settlers Green tax-free?",
+            answer: "Yes. New Hampshire has no general sales tax, so the outlet prices are what you pay at the register."
+        },
+        {
+            question: "Do you offer shopping deals?",
+            answer: "Yes. Ask us about our shopping deals when you book. Call 603-447-3720."
+        }
+    ],
+    "/AreaActivities/Cranmore/": [
+        {
+            question: "How far is Cranmore from Saco River Motor Lodge?",
+            answer: "About 9 miles, or 20 minutes, to Cranmore Mountain Resort in North Conway village. Attitash in Bartlett is about 35 minutes and Wildcat in Pinkham Notch about 47 minutes."
+        },
+        {
+            question: "Do you offer ski packages?",
+            answer: "Yes. We offer ski packages with Attitash, Wildcat, Cranmore and Shawnee Peak. Call 603-447-3720 for details."
+        },
+        {
+            question: "Is there lodging with a kitchen for a ski group?",
+            answer: "Yes. Our Saco Suites have 2 or 3 queen bedrooms, a full kitchen and radiant floor heat in winter, so a group can cook and warm up after a day on the mountain."
+        }
+    ],
+    "/AreaActivities/MtWashington/": [
+        {
+            question: "How far is Mount Washington from Saco River Motor Lodge?",
+            answer: "The Mt Washington Auto Road on Route 16 in Pinkham Notch is about 28 miles, or 50 minutes, from the lodge."
+        },
+        {
+            question: "When is the Mt Washington Auto Road open?",
+            answer: "The Auto Road is open to the public from late spring into the fall, and closes on days when summit weather is too severe. Check the Auto Road's website the morning you plan to go."
+        },
+        {
+            question: "Can you hike Mount Washington from Pinkham Notch?",
+            answer: "Yes. The Tuckerman Ravine Trail starts at the AMC Pinkham Notch Visitor Center on Route 16, a few miles south of the Auto Road. It is a long, strenuous day hike; start early and turn back if the weather changes."
+        }
     ]
 };
 
