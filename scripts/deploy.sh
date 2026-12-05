@@ -19,7 +19,6 @@ $SSH "$USER_@$HOST" "tar czf ~/tmp/public_html-\$(date +%Y%m%d-%H%M%S).tgz -C ww
 
 rsync -az --delete --exclude='.well-known' -e "$SSH" out/ "$USER_@$HOST:$DOCROOT"
 
-echo "Uploaded. Now flush the Dynamic Cache (no CLI for it on SiteGround):"
-echo "  Site Tools > Speed > Caching > Dynamic Cache > Flush Cache"
-echo "  https://tools.siteground.com/cacher?siteId=TFFEeVpYd0VJdz09"
-echo "Then check: curl -s https://www.sacoriverlodgeandsuites.com/ | grep canonical"
+# Flush SiteGround's Dynamic Cache over SSH (site-tools-client works on this host)
+$SSH "$USER_@$HOST" "site-tools-client domain-all update id=1 flush_cache=1" >/dev/null && echo "Uploaded and cache flushed."
+echo "Check: curl -s https://www.sacoriverlodgeandsuites.com/ | grep canonical"
