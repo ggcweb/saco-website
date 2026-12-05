@@ -1,4 +1,5 @@
 import { type Metadata } from "next";
+import { PageSchema } from "~/app/_components/PageSchema";
 
 const title = "Saco River Kayaking & Tubing, Conway NH | Saco River Motor Lodge";
 const description =
@@ -20,5 +21,10 @@ export const metadata: Metadata = {
 };
 
 export default function Layout({ children }: { children: React.ReactNode }) {
-  return <>{children}</>;
+  return (
+    <>
+      <PageSchema path="/AreaActivities/Kayak/" />
+      {children}
+    </>
+  );
 }

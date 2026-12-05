@@ -102,6 +102,7 @@ export const metadata: Metadata = {
 const jsonLd = {
   "@context": "https://schema.org",
   "@type": ["Motel", "Hotel", "LodgingBusiness"],
+  "@id": `${siteUrl}/#lodging`,
   name: "Saco River Motor Lodge & Suites",
   description: "Family-friendly motor lodge on the scenic Saco River in Center Conway, NH, with an outdoor pool, playground, fire pits, grills and direct river access. Pet-friendly king rooms, double rooms and 2–3 bedroom suites with full kitchens, about 15 minutes from North Conway in the Mount Washington Valley.",
   hasMap: "https://www.google.com/maps/search/?api=1&query=Saco+River+Motor+Lodge+%26+Suites+2626+E+Main+St+Center+Conway+NH",
@@ -136,14 +137,26 @@ const jsonLd = {
     { "@type": "LocationFeatureSpecification", name: "Air Conditioning", value: true },
     { "@type": "LocationFeatureSpecification", name: "Cable TV", value: true },
     { "@type": "LocationFeatureSpecification", name: "Microwave", value: true },
-    { "@type": "LocationFeatureSpecification", name: "Mini Fridge", value: true }
+    { "@type": "LocationFeatureSpecification", name: "Mini Fridge", value: true },
+    { "@type": "LocationFeatureSpecification", name: "Coffee Maker", value: true },
+    { "@type": "LocationFeatureSpecification", name: "Free Parking", value: true },
+    { "@type": "LocationFeatureSpecification", name: "Picnic Tables", value: true },
+    { "@type": "LocationFeatureSpecification", name: "Soccer Field", value: true },
+    { "@type": "LocationFeatureSpecification", name: "Full Kitchen (Suites)", value: true },
+    { "@type": "LocationFeatureSpecification", name: "Private Deck (Suites)", value: true },
+    { "@type": "LocationFeatureSpecification", name: "Non-Smoking Rooms", value: true }
   ],
+  smokingAllowed: false,
   petsAllowed: true,
   checkinTime: "16:00",
   checkoutTime: "10:00",
   starRating: {
     "@type": "Rating",
     ratingValue: "3"
+  },
+  potentialAction: {
+    "@type": "ReserveAction",
+    target: "https://reservation.asiwebres.com/v4/RoomAvailability.aspx?id=00e22842fd1a4b53bf3d6654ca2f1b9f&lang=en&Curr=1",
   },
   sameAs: [
     "https://www.facebook.com/SacoRiverLodgeAndSuites",

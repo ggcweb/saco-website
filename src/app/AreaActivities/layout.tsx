@@ -1,8 +1,7 @@
 import { type Metadata } from "next";
-import { generateBreadcrumbSchema, generateFAQSchema } from "~/lib/seo-config";
 
 export const metadata: Metadata = {
-    title: { default: "Area Activities - Skiing, Hiking, Shopping & Attractions", template: "%s | Saco River Motor Lodge" },
+    title: { default: "Things to Do in Conway & North Conway NH", template: "%s | Saco River Motor Lodge" },
     description: "Mt Washington Valley activities: skiing at Attitash, Wildcat & Cranmore, hiking, Settler's Green outlets, Storyland, Fryeburg Fair & Saco River kayaking.",
     keywords: ["Mt Washington Valley activities", "North Conway attractions", "Conway NH things to do", "Fryeburg Fair lodging", "Attitash ski lodge", "Storyland hotel", "White Mountains hiking", "Settler's Green shopping", "Saco River kayaking"],
     openGraph: {
@@ -11,27 +10,11 @@ export const metadata: Metadata = {
     },
 };
 
-const breadcrumbSchema = generateBreadcrumbSchema("/AreaActivities/");
-const faqSchema = generateFAQSchema("/AreaActivities/");
-
+// Breadcrumb/FAQ JSON-LD is rendered per page (PageSchema), so subpages get their own trail.
 export default function ActivitiesLayout({
     children,
 }: {
     children: React.ReactNode;
 }) {
-    return (
-        <>
-            <script
-                type="application/ld+json"
-                dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
-            />
-            {faqSchema && (
-                <script
-                    type="application/ld+json"
-                    dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
-                />
-            )}
-            {children}
-        </>
-    );
+    return <>{children}</>;
 }

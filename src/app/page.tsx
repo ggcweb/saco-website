@@ -3,7 +3,7 @@ import MainPage from "~/app/MainPage/MainPage"
 
 const title = "Saco River Motor Lodge & Suites | Hotel in Conway, NH";
 const description =
-  "A hotel in Conway, NH on the Saco River, minutes from North Conway: outdoor pool, playground, pet-friendly rooms and kitchen suites. 30 min to Story Land.";
+  "Hotel in Conway, NH on the Saco River: a pet-friendly riverfront motel in Center Conway with a pool and kitchen suites, near North Conway and the Fryeburg Fair.";
 
 export const metadata: Metadata = {
   title: { absolute: title },

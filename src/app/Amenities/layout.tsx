@@ -2,7 +2,7 @@ import { type Metadata } from "next";
 import { generateBreadcrumbSchema, generateFAQSchema } from "~/lib/seo-config";
 
 export const metadata: Metadata = {
-    title: "Amenities - Pool, Playground & BBQ Area",
+    title: "Amenities: Pool, Playground & Fire Pits",
     description: "Family-friendly amenities at Saco River Motor Lodge: largest pool in Mt Washington Valley, playground, BBQ grills, picnic area & fire pits in Conway NH.",
     keywords: ["Saco River Motor Lodge amenities", "Conway NH hotel pool", "family hotel playground", "Mt Washington Valley lodging amenities", "BBQ area motel", "New Hampshire hotel with pool"],
     openGraph: {

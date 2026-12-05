@@ -10,6 +10,7 @@ import P6 from "~/static/Pictures/Storyland/img_5.png"
 import P7 from "~/static/Pictures/Storyland/img_6.png"
 import Link from "next/link";
 import { MultiImageSlider } from "~/app/_components/multiImageCar";
+import { PageSchema } from "~/app/_components/PageSchema";
 
 type cardData = {
   name: string;
@@ -50,6 +51,7 @@ export default function Storyland() {
 
   return (
     <div className="min-h-screen bg-white">
+      <PageSchema path="/AreaActivities/Storyland/" />
       {/* Hero Section */}
       <section className="relative py-24 bg-ocean-deep text-white text-center">
         <div className="container mx-auto px-4 max-w-4xl">

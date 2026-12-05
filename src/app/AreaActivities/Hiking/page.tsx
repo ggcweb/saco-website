@@ -1,6 +1,7 @@
 import { type Metadata } from "next";
 import hiking from "~/static/Pictures/Carousel-Pictures/7405778508_4977b9aea7_m.jpg";
 import Image from "next/image";
+import { PageSchema } from "~/app/_components/PageSchema";
 
 export const metadata: Metadata = {
   title: "Hiking Trails in White Mountains NH",
@@ -10,6 +11,7 @@ export const metadata: Metadata = {
 export default function Hiking() {
   return (
     <div className="min-h-screen bg-white">
+      <PageSchema path="/AreaActivities/Hiking/" />
       {/* Hero Section */}
       <section className="relative py-24 bg-ocean-deep text-white text-center">
         <div className="container mx-auto px-4 max-w-4xl">
