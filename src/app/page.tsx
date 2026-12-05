@@ -1,9 +1,9 @@
 import { type Metadata } from "next";
 import MainPage from "~/app/MainPage/MainPage"
 
-const title = "Saco River Motor Lodge & Suites | Hotel on the Saco River, Conway NH";
+const title = "Saco River Motor Lodge & Suites | Hotel in Conway, NH";
 const description =
-  "Riverside motel and suites on the Saco River in Center Conway, NH, with an outdoor pool, playground, pet-friendly rooms and kitchen suites. 30 min to Story Land.";
+  "A hotel in Conway, NH on the Saco River, minutes from North Conway: outdoor pool, playground, pet-friendly rooms and kitchen suites. 30 min to Story Land.";
 
 export const metadata: Metadata = {
   title: { absolute: title },
