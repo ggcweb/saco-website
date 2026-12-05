@@ -70,7 +70,7 @@ export default function MainPage() {
       {/* Hero Section */}
       <HeroSection
         backgroundImage={heroImage}
-        title="Saco River Motor Lodge & Suites: A Riverside Hotel in Conway, NH"
+        title="Saco River Motor Lodge & Suites: Hotel in Conway, NH on the Saco River"
         subtitle="A family- and pet-friendly motel and suites on the Saco River, minutes from North Conway and the White Mountains"
       />
 

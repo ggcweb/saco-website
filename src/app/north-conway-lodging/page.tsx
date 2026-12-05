@@ -5,7 +5,7 @@ const siteUrl = "https://www.sacoriverlodgeandsuites.com";
 const bookUrl = "https://reservation.asiwebres.com/v4/RoomAvailability.aspx?id=00e22842fd1a4b53bf3d6654ca2f1b9f&lang=en&Curr=1";
 
 export const metadata: Metadata = {
-  title: "Lodging Near North Conway, NH - Motel & Suites in Conway",
+  title: "Hotels Near North Conway, NH: Motel & Suites in Conway",
   description:
     "Where to stay near North Conway, NH: Saco River Motor Lodge & Suites is a pet-friendly motel with an outdoor pool and kitchen suites, about 15 minutes from the village, Settlers Green and Cranmore.",
   alternates: { canonical: "/north-conway-lodging/" },
@@ -74,7 +74,7 @@ export default function NorthConwayLodging() {
 
       <section className="relative py-24 bg-ocean-deep text-white text-center">
         <div className="container mx-auto px-4 max-w-4xl">
-          <h1 className="heading-display mb-4 animate-fade-in-up">Lodging Near North Conway, NH</h1>
+          <h1 className="heading-display mb-4 animate-fade-in-up">Hotels Near North Conway, NH</h1>
           <p className="text-xl text-white/80 animate-fade-in-up" style={{ animationDelay: "100ms" }}>
             A quiet, family-run motel and suites on the Saco River, 15 minutes from the village
           </p>
