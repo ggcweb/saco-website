@@ -43,9 +43,18 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
                 </h1>
 
                 {/* Subtitle with delay */}
-                <p className="mb-10 max-w-2xl animate-fade-in-up text-lg font-light opacity-0 delay-200 md:text-xl lg:text-2xl" style={{ animationDelay: '200ms', animationFillMode: 'forwards' }}>
+                <p className="mb-6 max-w-2xl animate-fade-in-up text-lg font-light opacity-0 delay-200 md:text-xl lg:text-2xl" style={{ animationDelay: '200ms', animationFillMode: 'forwards' }}>
                     {subtitle}
                 </p>
+
+                {/* Real Google rating */}
+                <div
+                    className="mb-6 flex animate-fade-in-up items-center gap-2 text-base font-medium opacity-0"
+                    style={{ animationDelay: '300ms', animationFillMode: 'forwards' }}
+                >
+                    <span aria-hidden="true">★</span>
+                    <span>3.5 on Google (200 reviews)</span>
+                </div>
 
                 {/* CTA Button */}
                 <Link
