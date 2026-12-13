@@ -154,6 +154,14 @@ const jsonLd = {
     "@type": "Rating",
     ratingValue: "3"
   },
+  // Real Google rating (same number shown on the homepage hero), checked 2026-12-13.
+  aggregateRating: {
+    "@type": "AggregateRating",
+    ratingValue: "3.5",
+    reviewCount: "200",
+    bestRating: "5",
+    worstRating: "1"
+  },
   potentialAction: {
     "@type": "ReserveAction",
     target: "https://reservation.asiwebres.com/v4/RoomAvailability.aspx?id=00e22842fd1a4b53bf3d6654ca2f1b9f&lang=en&Curr=1",
