@@ -65,10 +65,9 @@ export const breadcrumbs: Record<string, BreadcrumbItem[]> = {
         { name: "Area Activities", url: "https://www.sacoriverlodgeandsuites.com/AreaActivities/" },
         { name: "Conway Scenic Railroad", url: "https://www.sacoriverlodgeandsuites.com/AreaActivities/Train/" }
     ],
-    "/AreaActivities/Kayak/": [
+    "/saco-river/": [
         { name: "Home", url: "https://www.sacoriverlodgeandsuites.com/" },
-        { name: "Area Activities", url: "https://www.sacoriverlodgeandsuites.com/AreaActivities/" },
-        { name: "Kayaking & River Fun", url: "https://www.sacoriverlodgeandsuites.com/AreaActivities/Kayak/" }
+        { name: "Saco River Guide", url: "https://www.sacoriverlodgeandsuites.com/saco-river/" }
     ],
     "/AreaActivities/Storyland/": [
         { name: "Home", url: "https://www.sacoriverlodgeandsuites.com/" },
@@ -88,6 +87,36 @@ export const breadcrumbs: Record<string, BreadcrumbItem[]> = {
 
 // FAQ data for schema markup
 export const faqs: Record<string, FAQItem[]> = {
+    "/saco-river/": [
+        {
+            question: "Where can you go tubing on the Saco River?",
+            answer: "The classic tubing stretch is in Center Conway, NH, running downstream to Weston's Beach in Fryeburg, Maine: slow, clear water with sandy beaches. Outfitters such as Saco Bound, on Route 302 in Center Conway, rent tubes and run shuttles. Don't tube from First Bridge in North Conway to Davis Park; that is an 8-mile paddle with no public take-out."
+        },
+        {
+            question: "How long does it take to tube the Saco River?",
+            answer: "Anywhere from about an hour for a 1-mile quick float near Center Conway to 3 or 4 hours for the longer outfitter trips, such as Center Conway to Weston's Beach. Low water makes it slower."
+        },
+        {
+            question: "Where does the Saco River start and end?",
+            answer: "It starts at Saco Lake at the top of Crawford Notch in New Hampshire's White Mountains and runs about 136 miles through Conway, NH and Fryeburg, Maine to Saco Bay on the Atlantic, between Saco and Biddeford, Maine."
+        },
+        {
+            question: "Is alcohol or glass allowed on the Saco River?",
+            answer: "Glass is not allowed on the river or the beaches. Maine law bans drinking in public, including at public landings, kegs are not allowed on the river, and the towns enforce their alcohol rules."
+        },
+        {
+            question: "Do you need a life jacket to tube the Saco River?",
+            answer: "Children 10 and under must wear a life jacket on a boat in both New Hampshire and Maine. For older tubers in open-bottom tubes it is recommended rather than required."
+        },
+        {
+            question: "How much does it cost to park at the Saco River?",
+            answer: "The Town of Conway charges about $20 per car in season at First Bridge and Davis Park. Weston's Beach in Fryeburg has free day parking, and Swan's Falls charges about $10. Fees change, so check on arrival."
+        },
+        {
+            question: "Where can I stay on the Saco River?",
+            answer: "Saco River Motor Lodge & Suites is a pet-friendly motel on the river in Center Conway, NH, with the Saco next to the property and Saco Bound's tube and canoe rentals across Route 302. Rooms, kitchen suites, a large pool and fire pits; call 603-447-3720."
+        }
+    ],
     "/Amenities/": [
         {
             question: "Does Saco River Motor Lodge have a pool?",
@@ -235,7 +264,7 @@ export const keywordMap: Record<string, string> = {
     "/AreaActivities/Foliage/": "Fall Foliage New Hampshire",
     "/AreaActivities/Fair/": "Fryeburg Fair Lodging",
     "/AreaActivities/Train/": "Conway Scenic Railroad",
-    "/AreaActivities/Kayak/": "Saco River Kayaking",
+    "/saco-river/": "Saco River",
     "/AreaActivities/Storyland/": "Storyland Hotel",
     "/AreaActivities/Cranmore/": "Cranmore Mountain Lodging",
 };

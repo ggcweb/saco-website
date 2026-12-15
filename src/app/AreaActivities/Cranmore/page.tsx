@@ -109,7 +109,7 @@ export default function Cranmore() {
             <p>
               Cranmore stays busy after the snow melts, with the mountain coaster, scenic chairlift rides and the aerial adventure
               park. Combine it with a swim in our pool and an afternoon on the{" "}
-              <Link href="/AreaActivities/Kayak" className={linkClass}>Saco River</Link>, right next to the lodge.
+              <Link href="/saco-river" className={linkClass}>Saco River</Link>, right next to the lodge.
             </p>
           </GuideSection>
 

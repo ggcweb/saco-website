@@ -104,6 +104,11 @@ export function Footer() {
                 </Link>
               </li>
               <li>
+                <Link href="/saco-river" className="hover:text-red-400 transition-colors">
+                  Saco River Guide
+                </Link>
+              </li>
+              <li>
                 <Link href="/north-conway-lodging" className="hover:text-red-400 transition-colors">
                   Lodging Near North Conway
                 </Link>

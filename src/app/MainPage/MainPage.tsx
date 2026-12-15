@@ -43,7 +43,7 @@ export default function MainPage() {
     { name: "Foliage", picture: foliage, link: "/AreaActivities/Foliage" },
     { name: "Fryeburg Fair", picture: fair, link: "/AreaActivities/Fair" },
     { name: "Train", picture: train, link: "/AreaActivities/Train" },
-    { name: "Saco River Kayaking", picture: kayak, link: "/AreaActivities/Kayak" },
+    { name: "Saco River Guide", picture: kayak, link: "/saco-river" },
     { name: "Cranmore Skiing", picture: cranmore, link: "/AreaActivities/Cranmore" },
     { name: "Storyland", picture: storyland, link: "/AreaActivities/Storyland" }
   ]
@@ -87,7 +87,7 @@ export default function MainPage() {
                   The Saco River Motor Lodge is nestled in the beautiful woods on the peaceful Saco River. As a young family, we wanted to create and design our grounds with families in mind.
                 </p>
                 <p>
-                  Our grounds has a large pool, playground for kids, firepits for roasting marshmallows, grills for barbeques and picnic tables for added comfort. There is a little soccer field behind the building for kids to play on. Sit and relax by our large pool or swim, canoe, kayak and tube down the beautiful Saco River located right next to us.
+                  Our grounds has a large pool, playground for kids, firepits for roasting marshmallows, grills for barbeques and picnic tables for added comfort. There is a little soccer field behind the building for kids to play on. Sit and relax by our large pool or swim, canoe, kayak and tube down the beautiful Saco River located right next to us; our <Link href="/saco-river" className="text-ocean-deep font-semibold underline">Saco River guide</Link> covers where to tube and paddle, the public beaches and the rules.
                 </p>
                 <p>
                   In the winter we have ski packages with many major ski mountains; Attitash, Wildcat, Cranmore and Shawnee Peak. All kinds of activities going on in and around the valley.
