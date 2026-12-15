@@ -116,7 +116,7 @@ export default function Activities() {
     { name: "Foliage", picture: foliage, link: "/AreaActivities/Foliage" },
     { name: "Fryeburg Fair", picture: fair, link: "/AreaActivities/Fair" },
     { name: "Train", picture: train, link: "/AreaActivities/Train" },
-    { name: "Summer Fun", picture: kayak, link: "/AreaActivities/Kayak" },
+    { name: "Saco River", picture: kayak, link: "/saco-river" },
     { name: "Storyland", picture: storyland, link: "/AreaActivities/Storyland" }
   ]
 

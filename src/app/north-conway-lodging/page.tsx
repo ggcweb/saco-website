@@ -143,7 +143,7 @@ export default function NorthConwayLodging() {
             <p>
               Spend the day at <Link href="/AreaActivities/Storyland" className="text-ocean-deep underline">Story Land</Link>{" "}
               in Glen, then come back for a swim, a cookout and{" "}
-              <Link href="/AreaActivities/Kayak" className="text-ocean-deep underline">kayaking or tubing on the Saco River</Link>{" "}
+              <Link href="/saco-river" className="text-ocean-deep underline">kayaking or tubing on the Saco River</Link>{" "}
               right next to the property.
             </p>
           </div>

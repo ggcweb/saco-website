@@ -108,7 +108,7 @@ export default function Storyland() {
                 That&apos;s where staying with us helps. Our <Link href="/RoomsandSuites" className="text-ocean-deep font-semibold underline">2–3 bedroom suites</Link> have full kitchens, so you can pack lunches and cook dinner instead of eating out every night. Back at the lodge there&apos;s a large outdoor pool, a playground, fire pits for s&apos;mores and grills for a cookout, and the dog is welcome too.
               </p>
               <p className="text-muted-foreground leading-relaxed">
-                Make a long weekend of it: a day at Story Land, a day <Link href="/AreaActivities/Kayak" className="text-ocean-deep font-semibold underline">tubing or kayaking the Saco River</Link> right next to the lodge, and an afternoon at the Settlers Green outlets on the way home.
+                Make a long weekend of it: a day at Story Land, a day <Link href="/saco-river" className="text-ocean-deep font-semibold underline">tubing or kayaking the Saco River</Link> right next to the lodge, and an afternoon at the Settlers Green outlets on the way home.
               </p>
             </div>
 
