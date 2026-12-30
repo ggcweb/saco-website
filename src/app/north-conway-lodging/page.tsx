@@ -142,7 +142,8 @@ export default function NorthConwayLodging() {
             <h3 className="text-xl font-semibold text-ocean-deep mb-2">Summer: Story Land, the river and the pool</h3>
             <p>
               Spend the day at <Link href="/AreaActivities/Storyland" className="text-ocean-deep underline">Story Land</Link>{" "}
-              in Glen, then come back for a swim, a cookout and{" "}
+              in Glen — see our <Link href="/AreaActivities/Storyland" className="text-ocean-deep underline">guide to hotels near Story Land</Link>{" "}
+              — then come back for a swim, a cookout and{" "}
               <Link href="/AreaActivities/Kayak" className="text-ocean-deep underline">kayaking or tubing on the Saco River</Link>{" "}
               right next to the property.
             </p>

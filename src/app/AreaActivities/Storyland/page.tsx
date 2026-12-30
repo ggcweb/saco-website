@@ -11,6 +11,7 @@ import P7 from "~/static/Pictures/Storyland/img_6.png"
 import Link from "next/link";
 import { MultiImageSlider } from "~/app/_components/multiImageCar";
 import { PageSchema } from "~/app/_components/PageSchema";
+import { GuideSection, GuideFaqs, GuideBooking, linkClass } from "~/app/_components/GuideSection";
 
 type cardData = {
   name: string;
@@ -18,23 +19,12 @@ type cardData = {
   link: string;
 };
 
-const title = "Hotel Near Story Land NH | Saco River Motor Lodge & Suites";
-const description =
-  "Hotel near Storyland in Glen, NH: Saco River Motor Lodge & Suites is 14 miles (about 30 min) from the park, with an outdoor pool, playground and kitchen suites.";
+const path = "/AreaActivities/Storyland/";
 
 export const metadata: Metadata = {
-  title: { absolute: title },
-  description,
-  openGraph: {
-    type: "website",
-    locale: "en_US",
-    url: "/AreaActivities/Storyland/",
-    siteName: "Saco River Motor Lodge & Suites",
-    title,
-    description,
-    images: [{ url: "/logo.png", width: 800, height: 600, alt: "Saco River Motor Lodge & Suites" }],
-  },
-  twitter: { card: "summary_large_image", title, description, images: ["/logo.png"] },
+  title: "Hotels Near Story Land, NH",
+  description:
+    "Hotels near Story Land in Glen, NH: Saco River Motor Lodge & Suites is 14 miles (about 30 min) from the park, with an outdoor pool, playground and kitchen suites — closer and cheaper than the hotels in North Conway village.",
 };
 
 export default function Storyland() {
@@ -51,15 +41,15 @@ export default function Storyland() {
 
   return (
     <div className="min-h-screen bg-white">
-      <PageSchema path="/AreaActivities/Storyland/" />
+      <PageSchema path={path} />
       {/* Hero Section */}
       <section className="relative py-24 bg-ocean-deep text-white text-center">
         <div className="container mx-auto px-4 max-w-4xl">
           <h1 className="heading-display mb-4 animate-fade-in-up">
-            Hotel Near Storyland: Family Lodging 30 Minutes from Story Land
+            Hotels Near Story Land, NH
           </h1>
           <p className="text-xl text-white/80 animate-fade-in-up" style={{ animationDelay: '100ms' }}>
-            Where Fantasy Lives!
+            14 miles from the park, on the Saco River in Center Conway
           </p>
         </div>
       </section>
@@ -80,37 +70,64 @@ export default function Storyland() {
               />
             </div>
 
-            <div className="prose prose-lg text-center max-w-3xl">
-              <p className="text-xl leading-relaxed font-medium text-ocean-deep">
-                A dream come true for all children.
-              </p>
-              <p className="text-muted-foreground leading-relaxed">
-                The Flying Fish, Humpty Dumpty, Bamboo Chutes, Cinderella and her Castle and Pumpkin Coach,
-                the Polar Caster, Mother Goose, Huff Puff and Whistle Railroad, and so many more...
-                Story Land is open every summer: weekends from Memorial Day Weekend through mid June;
-                every day from mid June to Labor Day; and then Saturdays & Sundays from Labor Day through Columbus Day.
-                With 21 wonderfully themed rides, three lively shows, countless unique play areas, and acres of
-                beautifully landscaped gardens and immaculate grounds, Story Land is the perfect place to create
-                family memories to last a lifetime. A New England favorite for generations of families since 1954.
-              </p>
-              <h2 className="text-2xl font-semibold text-ocean-deep pt-4">How far is Story Land from the lodge?</h2>
-              <p className="text-muted-foreground leading-relaxed">
-                Story Land is about 14 miles (30 minutes) from Saco River Motor Lodge. Families like staying with us for Story Land weekends: a pool and playground to come back to, suites with full kitchens, and lower rates than the hotels in the village.
-              </p>
-              <p className="text-muted-foreground leading-relaxed">
-                The drive is easy: take Route 302 west from Center Conway through Conway and North Conway, then follow Routes 16 and 302 north to Glen. Story Land sits on Route 16 in Glen, right where Route 302 turns west toward Bartlett. On summer weekends traffic through North Conway village can slow things down, so leave a little early if you want to be there when the gates open.
-              </p>
-              <h2 className="text-2xl font-semibold text-ocean-deep pt-4">Planning a Story Land trip</h2>
-              <p className="text-muted-foreground leading-relaxed">
-                Story Land&apos;s season runs from late May into late October: weekends to start, every day from mid June through Labor Day, then weekends through the fall. Hours and dates change each year, so check the park&apos;s calendar before you book. Most families spend a full day in the park, and little ones are usually ready for a swim and an early dinner afterward.
-              </p>
-              <p className="text-muted-foreground leading-relaxed">
-                That&apos;s where staying with us helps. Our <Link href="/RoomsandSuites" className="text-ocean-deep font-semibold underline">2–3 bedroom suites</Link> have full kitchens, so you can pack lunches and cook dinner instead of eating out every night. Back at the lodge there&apos;s a large outdoor pool, a playground, fire pits for s&apos;mores and grills for a cookout, and the dog is welcome too.
-              </p>
-              <p className="text-muted-foreground leading-relaxed">
-                Make a long weekend of it: a day at Story Land, a day <Link href="/AreaActivities/Kayak" className="text-ocean-deep font-semibold underline">tubing or kayaking the Saco River</Link> right next to the lodge, and an afternoon at the Settlers Green outlets on the way home.
+            <div className="max-w-3xl text-center">
+              <p className="text-xl leading-relaxed text-muted-foreground">
+                Looking for hotels near Story Land in Glen, NH? Saco River Motor Lodge &amp; Suites is about 14 miles
+                (30 minutes) away in Center Conway — close enough for an easy day trip to the park, with a pool,
+                playground and kitchen suites to come back to, at lower rates than the hotels in the village.
               </p>
             </div>
+
+            <GuideSection title="How far is Story Land from the lodge?">
+              <p>
+                Story Land is about 14 miles, or 30 minutes, from Saco River Motor Lodge &amp; Suites. Of all the
+                hotels near Story Land, we&apos;re one of the better bases for a family trip: take Route 302 west from
+                Center Conway through Conway and North Conway, then follow Routes 16 and 302 north to Glen. Story Land
+                sits on Route 16, right where Route 302 turns west toward Bartlett. On summer weekends, traffic
+                through North Conway village can slow things down, so leave a little early if you want to be there
+                when the gates open.
+              </p>
+            </GuideSection>
+
+            <GuideSection title="Why stay here instead of in the village">
+              <p>
+                Most hotels close to Storyland, NH sit right in North Conway village, closer to the park but at
+                village rates and village traffic. Staying with us trades a few extra minutes of driving for a
+                quieter stay, free parking right at your door, and{" "}
+                <Link href="/RoomsandSuites" className={linkClass}>2 to 3 bedroom suites</Link> with full kitchens,
+                so you can pack a lunch for the park and cook dinner instead of eating out every night. Back at the
+                lodge there&apos;s a large outdoor pool, a playground, fire pits for s&apos;mores and grills for a
+                cookout — and the dog is welcome too.
+              </p>
+            </GuideSection>
+
+            <GuideSection title="About Story Land">
+              <p>
+                The Flying Fish, Humpty Dumpty, Bamboo Chutes, Cinderella&apos;s Castle and Pumpkin Coach, the Polar
+                Caster, Mother Goose, and the Huff Puff and Whistle Railroad — Story Land has been a New England
+                family favorite since 1954, with 21 themed rides, three live shows and acres of landscaped grounds.
+              </p>
+            </GuideSection>
+
+            <GuideSection title="Planning a Story Land trip">
+              <p>
+                Story Land&apos;s season runs from late May into late October: weekends to start, every day from mid
+                June through Labor Day, then weekends through the fall. Hours and dates change each year, so check
+                the park&apos;s calendar before you book. Most families spend a full day in the park, and little ones
+                are usually ready for a swim and an early dinner afterward.
+              </p>
+              <p>
+                Make a long weekend of it: a day at Story Land, a day{" "}
+                <Link href="/AreaActivities/Kayak" className={linkClass}>tubing or kayaking the Saco River</Link>{" "}
+                right next to the lodge, and an afternoon at the{" "}
+                <Link href="/AreaActivities/SettlersGreen" className={linkClass}>Settlers Green outlets</Link> on the
+                way home.
+              </p>
+            </GuideSection>
+
+            <GuideFaqs path={path} />
+
+            <GuideBooking />
 
           </div>
         </div>

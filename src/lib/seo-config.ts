@@ -146,6 +146,24 @@ export const faqs: Record<string, FAQItem[]> = {
             answer: "Yes! The Saco River is right next to our property. We have canoe and kayak rentals available for guests, and there are also rental companies nearby like Saco Bound."
         }
     ],
+    "/AreaActivities/Storyland/": [
+        {
+            question: "What hotels are near Story Land, NH?",
+            answer: "Saco River Motor Lodge & Suites is about 14 miles (30 minutes) from Story Land in Glen, NH, in Center Conway on Route 302 — closer to the highway than most hotels in North Conway village, and usually cheaper."
+        },
+        {
+            question: "How far is Saco River Motor Lodge from Story Land?",
+            answer: "About 14 miles, or 30 minutes by car. Take Route 302 west through Conway and North Conway, then Routes 16 and 302 north to Glen, where Story Land sits on Route 16."
+        },
+        {
+            question: "Is there a hotel closer to Story Land with a kitchen?",
+            answer: "Yes. Our 2 and 3 bedroom suites have full kitchens, so you can pack lunches for the park and cook dinner after a day at Story Land instead of eating out every night."
+        },
+        {
+            question: "What's a good base for a Story Land family trip?",
+            answer: "A pool and playground to come back to after the park, kitchen suites for families, and a quieter stay than the hotels right in the village — plus the Saco River next door for a swim or a float the next day."
+        }
+    ],
     "/AreaActivities/Fair/": [
         {
             question: "How far is Saco River Motor Lodge from the Fryeburg Fair?",
@@ -236,7 +254,7 @@ export const keywordMap: Record<string, string> = {
     "/AreaActivities/Fair/": "Fryeburg Fair Lodging",
     "/AreaActivities/Train/": "Conway Scenic Railroad",
     "/AreaActivities/Kayak/": "Saco River Kayaking",
-    "/AreaActivities/Storyland/": "Storyland Hotel",
+    "/AreaActivities/Storyland/": "Hotels Near Story Land NH",
     "/AreaActivities/Cranmore/": "Cranmore Mountain Lodging",
 };
 
